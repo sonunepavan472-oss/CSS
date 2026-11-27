@@ -1,0 +1,21 @@
+h1 {
+    border: 3px solid black;
+    width: 25%;
+}
+
+#outer {
+    height: 300px;
+    width: 300px;
+    background-color: pink;
+    margin: 50pxpx;
+      
+}
+
+#inner {
+    height: 100px;
+    width: 100px;
+    background-color: burlywood;
+    margin-left: 10%;
+  
+}
+

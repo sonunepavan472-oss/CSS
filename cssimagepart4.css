@@ -1,0 +1,8 @@
+div {
+    width: 350px;
+    height: 180px;
+    background-color: #7aa874;
+    margin: 10px auto;
+    background-image:url("images.jpg") ;
+    background-size:contain;
+}

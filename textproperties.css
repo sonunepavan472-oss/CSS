@@ -1,0 +1,16 @@
+h1{
+    text-align:center;
+    text-decoration:  wavy orange underline;
+    letter-spacing: 1.5px;
+}
+
+p{
+    text-align:justify;
+    line-height: normal;
+    font-size: 15px;
+}
+
+h2{
+    font-weight: normal;
+    text-decoration:dotted blue line-through;
+}

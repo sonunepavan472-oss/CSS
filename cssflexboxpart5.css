@@ -1,0 +1,46 @@
+#container {
+    height: 600px;
+    width: 50%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    /* flex-wrap: wrap;
+    align-items: baseline; */
+    align-content: flex-start ;
+    flex: 2 3 100px;
+
+   
+}
+
+#org {
+
+     /* align-self: center; */
+     /* flex-basis: 5px; */
+     /* flex-grow: 1; */
+     /* flex-shrink: 3; */
+
+     flex: 2 3 100px;
+
+}
+
+#indi {
+    /* align-self: center;
+    flex-basis: 2px; */
+}
+
+
+h1 {
+    text-align: center;
+}
+
+#container div {
+    height: 150px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+
+}
